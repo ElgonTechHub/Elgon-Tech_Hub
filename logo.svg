@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 80" width="200" height="80">
+  <!-- Background -->
+  <rect width="200" height="80" fill="#000000"/>
+  
+  <!-- Mountain Range -->
+  <path d="M20 60 L40 30 L60 45 L80 20 L100 35 L120 25 L140 40 L160 30 L180 50 L200 45 L200 60 Z" fill="#2563eb"/>
+  
+  <!-- Circuit Board Lines -->
+  <!-- Left side -->
+  <line x1="20" y1="60" x2="10" y2="60" stroke="#2563eb" stroke-width="2"/>
+  <line x1="10" y1="60" x2="10" y2="55" stroke="#2563eb" stroke-width="2"/>
+  <line x1="10" y1="55" x2="5" y2="55" stroke="#2563eb" stroke-width="2"/>
+  <line x1="10" y1="60" x2="10" y2="65" stroke="#2563eb" stroke-width="2"/>
+  <line x1="10" y1="65" x2="5" y2="65" stroke="#2563eb" stroke-width="2"/>
+  
+  <!-- Right side -->
+  <line x1="180" y1="50" x2="190" y2="50" stroke="#2563eb" stroke-width="2"/>
+  <line x1="190" y1="50" x2="190" y2="45" stroke="#2563eb" stroke-width="2"/>
+  <line x1="190" y1="45" x2="195" y2="45" stroke="#2563eb" stroke-width="2"/>
+  <line x1="190" y1="50" x2="190" y2="55" stroke="#2563eb" stroke-width="2"/>
+  <line x1="190" y1="55" x2="195" y2="55" stroke="#2563eb" stroke-width="2"/>
+  
+  <!-- Circuit Nodes -->
+  <circle cx="10" cy="60" r="2" fill="#2563eb"/>
+  <circle cx="10" cy="55" r="2" fill="#2563eb"/>
+  <circle cx="5" cy="55" r="2" fill="#2563eb"/>
+  <circle cx="10" cy="65" r="2" fill="#2563eb"/>
+  <circle cx="5" cy="65" r="2" fill="#2563eb"/>
+  <circle cx="190" cy="50" r="2" fill="#2563eb"/>
+  <circle cx="190" cy="45" r="2" fill="#2563eb"/>
+  <circle cx="195" cy="45" r="2" fill="#2563eb"/>
+  <circle cx="190" cy="55" r="2" fill="#2563eb"/>
+  <circle cx="195" cy="55" r="2" fill="#2563eb"/>
+  
+  <!-- Text -->
+  <text x="100" y="70" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="16" font-weight="bold">ELGON</text>
+  <text x="100" y="85" text-anchor="middle" fill="#ffffff" font-family="Arial, sans-serif" font-size="12">TECH HUB</text>
+</svg>

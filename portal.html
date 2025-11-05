@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>User Portal • Learning</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <div class="logo-title">
+        <img src="logo.svg" alt="Logo" style="height:32px;vertical-align:middle;">
+        <span style="margin-left:8px;font-weight:600;">Learning Portal</span>
+      </div>
+      <nav>
+        <a href="index.html">Home</a>
+        <button id="portalLogoutBtn" class="btn" style="margin-left:16px;">Logout</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container" style="padding-top:calc(var(--header-height, 60px) + 24px);padding-bottom:48px;">
+    <section id="portalWelcome" class="section"></section>
+    <section id="portalPlayer" class="section"></section>
+    <section id="portalProgress" class="section"></section>
+  </main>
+  <script src="https://www.youtube.com/iframe_api"></script>
+  <script src="script.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      try { syncHeaderHeight(); } catch {}
+      if (typeof renderPortalApp === 'function') {
+        renderPortalApp();
+      } else {
+        document.getElementById('portalWelcome').innerHTML = '<p>Portal script not loaded.</p>';
+      }
+    });
+  </script>
+</body>
+<style>
+  .section { margin: 16px 0; }
+  .portal-course-select { display:flex; gap:12px; align-items:center; flex-wrap:wrap; }
+  .lesson-list { display:flex; flex-wrap:wrap; gap:8px; margin-top:12px; }
+  .lesson-chip { padding:6px 10px; border:1px solid #ddd; border-radius:16px; cursor:pointer; background:#fff; }
+  .lesson-chip.active { background:#0d6efd; color:#fff; border-color:#0d6efd; }
+  .video-frame { width:100%; aspect-ratio:16/9; border:0; border-radius:8px; background:#000; }
+  .player-actions { margin-top:12px; display:flex; gap:8px; }
+  .progress-bar { height:8px; background:#eee; border-radius:6px; overflow:hidden; }
+  .progress-fill { height:100%; background:#0d6efd; width:0%; }
+  .btn.mark-done { background:#198754; color:#fff; }
+</style>
+
